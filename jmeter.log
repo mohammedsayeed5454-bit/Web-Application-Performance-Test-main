@@ -1,0 +1,20 @@
+2026-06-17 03:50:52,260 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-06-17 03:50:52,276 INFO o.a.j.JMeter: Loading user properties from: C:\Users\Dell\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\user.properties
+2026-06-17 03:50:52,276 INFO o.a.j.JMeter: Loading system properties from: C:\Users\Dell\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\system.properties
+2026-06-17 03:50:52,283 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-06-17 03:50:52,283 INFO o.a.j.JMeter: Version 5.6.3
+2026-06-17 03:50:52,283 INFO o.a.j.JMeter: java.version=25.0.1
+2026-06-17 03:50:52,283 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-06-17 03:50:52,283 INFO o.a.j.JMeter: os.name=Windows 11
+2026-06-17 03:50:52,284 INFO o.a.j.JMeter: os.arch=amd64
+2026-06-17 03:50:52,284 INFO o.a.j.JMeter: os.version=10.0
+2026-06-17 03:50:52,284 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-06-17 03:50:52,284 INFO o.a.j.JMeter: java.awt.headless=null
+2026-06-17 03:50:52,284 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-06-17 03:50:52,284 INFO o.a.j.JMeter: Available Processors =8
+2026-06-17 03:50:52,298 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-06-17 03:50:52,299 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-06-17 03:50:52,299 INFO o.a.j.JMeter: JMeterHome=C:\Users\Dell\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3
+2026-06-17 03:50:52,299 INFO o.a.j.JMeter: user.dir  =C:\Users\Dell\Desktop\Web-Application-Performance-Test-main
+2026-06-17 03:50:52,300 INFO o.a.j.JMeter: PWD       =C:\Users\Dell\Desktop\Web-Application-Performance-Test-main
+2026-06-17 03:50:52,304 INFO o.a.j.JMeter: IP: 192.168.1.133 Name: DESKTOP-G7DQN8K FullName: DESKTOP-G7DQN8K.home
